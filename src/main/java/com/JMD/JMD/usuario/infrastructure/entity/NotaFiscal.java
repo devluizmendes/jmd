@@ -20,6 +20,6 @@ public class NotaFiscal {
     private double valor;
     private String remetente;
     private Double peso;
-    private String Conteiner;
+    private String conteiner;
     private String produto;
 }
