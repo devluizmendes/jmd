@@ -30,6 +30,7 @@ public class ClienteService {
         Cliente clienteExistente = buscarPorId(id);
         clienteExistente.setNome(clienteAtualizado.getNome());
         clienteExistente.setCnpj(clienteAtualizado.getCnpj());
+        clienteExistente.setEndereco(clienteAtualizado.getEndereco());
         return clienteRepository.save(clienteExistente);
     }
 
